@@ -2,7 +2,7 @@
 <div align="center">
   <h1>Joel Thomas</h1>
   <p><strong>Software Engineering · Full Stack Development · AI/ML</strong></p>
-  <p>B.E. Information Technology · CBIT Hyderabad · Class of 2028</p>
+  <p>B.E. Information Technology</p>
   <p>
     <a href="https://linkedin.com/in/joelthomas1701">LinkedIn</a> ·
     <a href="mailto:joel.thomas.1701@gmail.com">Email</a> ·
